@@ -1,4 +1,4 @@
-# Dashboard comercial | Control de ventas
+# Dashboard comercial y control de ventas
 
 **Power BI · DAX · MySQL**
 
